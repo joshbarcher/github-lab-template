@@ -1,8 +1,8 @@
 const poem = `
-    Behold the coder, with weary eyes,
+    Behold the vibe coder, with weary eyes,
     Fueled by caffeine and pizza pies.
-    At 3 A.M., they chase a dream,
-    Debugging life with zero esteem.
+    At 3 A.M., they frontend frameworks,
+    Debugging life with Claude Code AI's gleam.
 
     "Just one more line," they boldly claim,
     Until the bug hunt turns to shame.
@@ -24,13 +24,13 @@ const poem = `
     "Move it to Done," the scrum master cheers,
     Yet technical debt draws closer, near.
 
-    Stack Overflow, our saving grace,
-    With snippets stolen—cut, then paste.
-    We offer prayers to gods of code,
+    Agent mode, our saving grace,
+    With code generated, stolen—cut, then paste.
+    We offer prayers to LLMs up high,
     In hopes the CI won't explode.
 
     Docker containers drift like ghosts,
-    While Jenkins breaks and haunts our posts.
+    While GitHub actions breaks and haunts our posts.
     The cloud is down? Oh, what fresh hell!
     "Just restart it," we know too well.
 
